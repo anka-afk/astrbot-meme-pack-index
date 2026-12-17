@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-07T07:19:59Z",
+  "generated_at": "2026-12-16T10:26:00Z",
   "maintainer": "anka-afk",
   "repository": "anka-afk/astrbot-meme-pack-index",
   "packs": [
@@ -357,6 +357,26 @@
         "type": "github",
         "repo": "DumKing/ChineseBQB-AstrBot",
         "ref": "v1.1.0",
+        "subpath": "."
+      }
+    },
+    {
+      "id": "clawd-400",
+      "name": "Clawd 400 像素动图包",
+      "version": "1.0.0",
+      "maintainer": "Finch0714",
+      "description": "400 个 Clawd（Claude Code 吉祥物）透明背景像素动图（480×480），按编程、情绪、日常、运动等分为 8 类。",
+      "license": "CC-BY-4.0 (Original art by 风花叶 / khiqwq/clawd-400)",
+      "verified": false,
+      "tags": ["clawd", "pixel-art", "gif", "animated", "dev", "cute"],
+      "previews": [
+        "https://raw.githubusercontent.com/Finch0714/astrbot-meme-pack-clawd-400/main/memes/video/008_phones_on.gif",
+        "https://raw.githubusercontent.com/Finch0714/astrbot-meme-pack-clawd-400/main/memes/video/001_cook_veggies.gif"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "Finch0714/astrbot-meme-pack-clawd-400",
+        "ref": "main",
         "subpath": "."
       }
     }
